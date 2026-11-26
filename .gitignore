@@ -4,3 +4,6 @@ transformerApi/saved_models/
 
 # Secretos (ADMIN_KEY, API_KEYS, DATABASE_URL)
 .env
+
+# Entorno del despliegue en contenedor (docker/)
+docker/.env
